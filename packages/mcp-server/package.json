@@ -26,7 +26,7 @@
     "@l2d/renderer": "workspace:*",
     "@l2d/schema": "workspace:*",
     "@modelcontextprotocol/sdk": "^1.32.1",
-    "ws": "^8.18.0",
+    "ws": "^8.23.0",
     "zod": "^4.6.6"
   },
   "devDependencies": {
